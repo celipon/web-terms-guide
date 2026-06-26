@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webアプリ制作 基礎用語ガイド</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">Beginner's Web Terms</p>
+      <h1>Webアプリ制作 基礎用語ガイド</h1>
+      <p class="lead">
+        Webアプリ制作でよく出てくる言葉を、分野ごとに整理して学ぶためのガイドです。
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about-section" aria-labelledby="about-title">
+      <div class="section-inner">
+        <h2 id="about-title">このサイトについて</h2>
+        <p>
+          このサイトは、Web技術を学び始めた人が基礎用語を少しずつ理解できるように作る学習ページです。
+          まずはカテゴリごとに全体像をつかみ、あとから用語の説明を追加していきます。
+        </p>
+      </div>
+    </section>
+
+    <section class="section flow-section" aria-labelledby="flow-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">How The Web Works</p>
+          <h2 id="flow-title">ブラウザで https://www.getworks.co.jp を開いた瞬間に何が起きる？</h2>
+          <p>URLを入力してからWebサイトが表示されるまでに、ブラウザの裏側で進む処理を順番に追ってみましょう。</p>
+        </div>
+
+        <div class="flow-chart" aria-label="Webサイトが表示される流れ">
+          <button class="flow-card" type="button" data-flow-term="ドメイン">
+            <span class="flow-number">01</span>
+            <span class="flow-content">
+              <span class="flow-title">URLを入力</span>
+              <span class="flow-description">ブラウザに https://www.getworks.co.jp を入力してアクセスを始める</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="ドメイン">
+            <span class="flow-number">02</span>
+            <span class="flow-content">
+              <span class="flow-title">ドメイン</span>
+              <span class="flow-description">URLの中から www.getworks.co.jp というドメイン名を取り出す</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="DNS">
+            <span class="flow-number">03</span>
+            <span class="flow-content">
+              <span class="flow-title">DNS</span>
+              <span class="flow-description">ドメイン名に対応する接続先のIPアドレスを調べる</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="IP">
+            <span class="flow-number">04</span>
+            <span class="flow-content">
+              <span class="flow-title">IPアドレス</span>
+              <span class="flow-description">ブラウザがどのWebサーバーへ向かえばよいか分かる</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="Webサーバー">
+            <span class="flow-number">05</span>
+            <span class="flow-content">
+              <span class="flow-title">Webサーバー</span>
+              <span class="flow-description">リクエストを受け取り、HTML・CSS・JavaScriptなどを返す</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="HTTP / HTTPS">
+            <span class="flow-number">06</span>
+            <span class="flow-content">
+              <span class="flow-title">HTTP / HTTPS</span>
+              <span class="flow-description">ブラウザとWebサーバーが決まったルールでデータをやり取りする</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="HTML">
+            <span class="flow-number">07</span>
+            <span class="flow-content">
+              <span class="flow-title">HTML</span>
+              <span class="flow-description">見出し、文章、画像、リンクなどページの骨組みを読み込む</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="CSS">
+            <span class="flow-number">08</span>
+            <span class="flow-content">
+              <span class="flow-title">CSS</span>
+              <span class="flow-description">色、余白、レイアウトなどのデザインをページに適用する</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="JavaScript">
+            <span class="flow-number">09</span>
+            <span class="flow-content">
+              <span class="flow-title">JavaScript</span>
+              <span class="flow-description">ボタン操作、検索、表示切り替えなどの動きを画面に加える</span>
+            </span>
+          </button>
+
+          <button class="flow-card" type="button" data-flow-term="HTML">
+            <span class="flow-number">10</span>
+            <span class="flow-content">
+              <span class="flow-title">ブラウザにWebサイトが表示される</span>
+              <span class="flow-description">読み込んだHTML・CSS・JavaScriptを組み合わせて画面として表示する</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories-section" aria-labelledby="categories-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Categories</p>
+          <h2 id="categories-title">カテゴリ一覧</h2>
+          <p>学びたい分野から選べるように、Webアプリ制作の基本カテゴリを整理しています。</p>
+        </div>
+
+        <div class="category-grid" id="categoryGrid">
+          <article class="category-card">
+            <span class="category-number">01</span>
+            <h3>インターネットの基礎</h3>
+            <p>IP、ドメイン、通信、環境など、Webの土台になる考え方を扱います。</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">02</span>
+            <h3>コンテンツ</h3>
+            <p>静的・動的なページやCMSなど、サイトの中身に関わる言葉を扱います。</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">03</span>
+            <h3>Web制作</h3>
+            <p>HTML、CSS、JavaScriptなど、画面を作るための基本を扱います。</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">04</span>
+            <h3>レンダリング</h3>
+            <p>ブラウザがページを読み込み、表示するまでの流れを扱います。</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">05</span>
+            <h3>開発</h3>
+            <p>エディタ、バージョン管理、デバッグなど、制作作業に関わる言葉を扱います。</p>
+          </article>
+
+          <article class="category-card">
+            <span class="category-number">06</span>
+            <h3>インフラ・運用</h3>
+            <p>サーバー、公開、保守など、Webアプリを動かし続けるための言葉を扱います。</p>
+          </article>
+        </div>
+
+        <div class="terms-area">
+          <div class="search-area">
+            <label for="termSearch">用語を検索</label>
+            <input
+              type="search"
+              id="termSearch"
+              class="search-input"
+              placeholder="例: DNS、HT"
+              autocomplete="off"
+            >
+          </div>
+
+          <div id="termsContainer"></div>
+
+          <p class="no-results" id="noResults" hidden>一致する用語がありません。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Webアプリ制作 基礎用語ガイド</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
